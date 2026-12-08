@@ -16,3 +16,14 @@
 html{scroll-behavior:smooth}section[id],details[id]{scroll-margin-top:30px}.simple-header{position:relative;z-index:2}.simple-nav{display:flex;gap:30px;font-size:12px}.simple-nav a{display:flex;align-items:center;gap:8px;padding:12px 0}.simple-nav a:last-child{border-bottom:1px solid var(--teal)}.expertise-index summary{padding-left:0}.expertise-expanded{padding-left:0}.expertise-expanded ul{list-style:none;padding:0}.expertise-expanded li{padding:8px 0;border-bottom:1px solid #c9d2c9}.process-line>div:before{display:none}.process-line h3{margin-top:10px}.founder-links{display:flex;flex-wrap:wrap;gap:25px}.founder-mark{font-size:100px}.contact-simple{background:#dfe5e2;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.contact-simple>div>p{max-width:430px}.contact-caption{font-size:10px;margin-top:16px}.footer-notices{display:flex;flex-wrap:wrap;gap:20px;padding-top:25px}.footer-notices details{flex:1;min-width:220px}.footer-notices summary{cursor:pointer;font-size:11px}.footer-notices p{font-size:11px;max-width:500px;margin:15px 0}.footer-notices summary::marker{color:var(--teal)}
 @media(max-width:760px){.simple-header{height:auto;min-height:125px;flex-wrap:wrap;padding:20px 6%;gap:15px}.simple-nav{position:static;padding:0;background:transparent;box-shadow:none;gap:22px;width:100%;justify-content:space-between;font-size:11px}.simple-nav a{padding:0 0 8px}.contact-simple{grid-template-columns:1fr;gap:15px}.founder-links{gap:12px}.founder-mark{font-size:90px}.expertise-expanded{padding-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Urban Engine homepage preview */
+.engine-preview-link{display:block;border:1px solid #587477;background:#1b303e;color:#f7f5ed;text-decoration:none;overflow:hidden}
+.engine-preview-window{height:clamp(360px,39vw,600px);position:relative;background:#e9eee7;overflow:hidden}
+.engine-preview-window iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
+.engine-preview-link:focus-visible{outline:3px solid #c8d4bd;outline-offset:6px}
+.engine-preview-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 20px;border-top:1px solid #587477}
+.engine-preview-caption>span{font-size:11px;letter-spacing:.12em;color:#c8d4bd}
+.engine-preview-caption strong{font-size:15px;font-weight:500}.engine-preview-caption strong span{margin-left:12px}
+.engine-preview-link:hover .engine-preview-caption{background:#29424e}
+@media(max-width:600px){.engine-preview-window{height:420px}.engine-preview-caption{padding:20px 15px;flex-wrap:wrap}}
